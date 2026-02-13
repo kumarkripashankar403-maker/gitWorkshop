@@ -3,6 +3,13 @@ const age = 18;
 const name = "Kumar kripa shankar"
 
 function getName(name) {
-    return name;
+    return name2;
 }
-khgf
+
+function getRoll() {
+    return "roll number";
+}
+
+function sale() {
+    return "sale";
+}
